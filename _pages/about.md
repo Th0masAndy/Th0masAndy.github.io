@@ -37,7 +37,7 @@ My research interests include Secure Multi-party Computation (MPC), Homomorphic 
   <div class="pub-title-row">
     <span class="pub-title">SecDVA: A Maliciously Secure Multi-Party Framework for Data Value Assessment in Modern Machine Learning Data Markets</span>
     <span class="pub-badge conference">ICDE 2027</span>
-    <a class="pub-link" href="">Paper</a>
+    <a class="pub-link" href="https://arxiv.org/abs/2611.15373">Paper</a>
     <a class="pub-link" href="">Code</a>
   </div>
   <div class="pub-authors">
