@@ -37,8 +37,8 @@ My research interests include Secure Multi-party Computation (MPC), Homomorphic 
   <div class="pub-title-row">
     <span class="pub-title">Efficient Fuzzy PSI and Its Extensions from Secret-shared Fuzzy Matching</span>
     <span class="pub-badge conference">USENIX 2027</span>
-    <a class="pub-link" href="">Paper</a>
-    <a class="pub-link" href="">Code</a>
+    <a class="pub-link" href="{{ '/files/papers/27-usenix-1.pdf' | relative_url }}">Paper</a>
+    <a class="pub-link" href="https://github.com/Th0masAndy/FPSI">Code</a>
   </div>
   <div class="pub-authors">
     <span class="pub-self-author">Xinpeng Yang</span>, Meng Hao*, Yanxue Jia, Chenkai Weng, Yonggang Wen, Tianwei Zhang
